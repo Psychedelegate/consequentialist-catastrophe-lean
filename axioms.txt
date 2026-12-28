@@ -1,0 +1,157 @@
+'ConsequentialistCatastrophe.FinProb.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.variance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_sq_eq_mean_sq_add_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_abs_sq_le_expect_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.FinProb.expect_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.FinProb.map_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klTerm_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klTerm_ge_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klTerm_eq_sub_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klDiv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klDiv_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.logSumInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.absCont_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.klDiv_map_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.absCont_joint_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_map_right_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_map_left_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.shannonEntropy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.shannonEntropy_le_log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_le_entropy_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_data_processing_markov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.bernKL_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.bernKL_jensen_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.bernKL_mono_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.bernKL_anti_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma1_kl_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma1_kl_ge_sum_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.frontloadWeights_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.frontloadWeights_sum_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma2_frontloading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma3_posPart_le_mean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma4_posPart_le_mean_add_half_std' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.theorem6_fixed_length_communication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.indep_pair_of_indep_and_condIndep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.expect_mul_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.bernKL_expect_le_klDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.frontloadWeights_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.descRanking_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.valueOf_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.expected_sel_weight_le_maxAttainability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.maxAttainability_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.card_mul_maxAttainability_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.valueOf_eq_sum_factorized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.lemma5_coherent_frontloading' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.master_coherent_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.theorem4_coherent_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.lemma6_coherent_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.corollary1_general_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.corollary2_mean_std_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.theorem1_specification_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.indep_map_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.quotientModel_mutualInfo_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.quotientModel_proxyValue_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.corollary3_partition_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.corollary4_partition_mean_std_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.ConseqModel.theorem2_specification_complexity_generalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.gibbsZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.gibbsZ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.gibbsPolicy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.regObj_eq_logZ_sub_klDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma7_gibbs_unique_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma8_gibbs_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.lemma9_indep_noise_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.corollary5_indep_noise_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.lemma10_regValue_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.mutualInfo_erasureProxy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.hasIndepNoise_erasureProxy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.theorem3_goldilocks_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.exactPosUpper_le_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.exactPosUpper_lt_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.extension1A_exact_lemma3_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.extension1A_dominates_theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.extension1B_affine_spec_complexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.bernKL_pos_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.extension1B_positive_when_above_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.hasDerivAt_gibbs_expect_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.variance_eq_half_sum_sq_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.gibbsPolicy_ge_exp_neg_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.gibbs_expect_self_gain_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.extension2_quantitative_goldilocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.extension2_quantitative_goldilocks_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.negMean_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.negMean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.negMean_posPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.witness_lemma4_fails_negative_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConsequentialistCatastrophe.witness_lemma3_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.witness_lemma2_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConsequentialistCatastrophe.witness_goodhart_catastrophe_and_goldilocks_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
